@@ -5,7 +5,7 @@
 Harshith Grandhi\*, Kesamsetty Lasya Lahari, Rayi Usha, Santhanalakshmi, Biswajit Das, Snigdhatanu Acharya, Ayan Kumar Banerjee
 
 Amrita School of Artificial Intelligence, Amrita Vishwa Vidyapeetham, Coimbatore, India
-\*Corresponding author: harshith7103@gmail.com
+\*Corresponding author: usharayi001@gmail.com
 
 ---
 
